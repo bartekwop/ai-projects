@@ -10,6 +10,11 @@
       "name": "demos",
       "source": "./plugins/demos",
       "description": "Eleven demo skills: CV for AI roles, outbound system, hiring signals, company discovery, live discovery console, exam tutor, AI Cards, psychoeducation, text check, agent gate, social stats"
+    },
+    {
+      "name": "career",
+      "source": "./plugins/career",
+      "description": "Full CV skill for AI and FDE roles (free, PL/EN)"
     }
   ]
 }
