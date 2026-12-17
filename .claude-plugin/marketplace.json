@@ -1,0 +1,15 @@
+{
+  "name": "bartosz-wojtas-demos",
+  "description": "Demo versions (about 1%) of AI tools built by Bartosz Wojtas",
+  "owner": {
+    "name": "Bartosz Wojtas",
+    "url": "https://www.linkedin.com/in/bartosz-wojtas/"
+  },
+  "plugins": [
+    {
+      "name": "demos",
+      "source": "./plugins/demos",
+      "description": "Eleven demo skills: CV for AI roles, outbound system, hiring signals, company discovery, live discovery console, exam tutor, AI Cards, psychoeducation, text check, agent gate, social stats"
+    }
+  ]
+}
