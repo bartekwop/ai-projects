@@ -14,6 +14,8 @@
 
 The tool itself, its prompts and data are not in this repo. Want to use it or build something similar? [Message me on LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/).
 
+*About me:* many years in B2B sales for the IT market, today a hybrid sales and AI role at a software house. I also offer consulting: B2B sales, outbound and prospecting, AI transformation and bringing AI into teams, AI agents and multi-agent systems, AI careers. If your company needs any of this, let me know. More in the [main README](../README.md).
+
 ---
 
 # Agent AI w tle z kontrolerem i bramką
@@ -29,3 +31,5 @@ The tool itself, its prompts and data are not in this repo. Want to use it or bu
 **Wypróbuj.** `python3 demos/run.py agent-gate` and skill `/demos:agent-gate`
 
 Samego narzędzia, promptów i danych nie ma w tym repo. Chcesz z niego skorzystać albo zbudować coś podobnego? [Napisz do mnie na LinkedInie](https://www.linkedin.com/in/bartosz-wojtas/).
+
+*O mnie:* od lat w sprzedaży B2B na rynku IT, dziś hybrydowa rola sprzedaży i AI w software housie. Oferuję też consulting: sprzedaż B2B, outbound i prospecting, transformacja i wdrażanie AI w zespołach, agenci AI i systemy wieloagentowe, kariera w AI. Jeśli Twoja firma tego potrzebuje, daj znać. Więcej w [README](../README.pl.md).

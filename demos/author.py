@@ -9,6 +9,8 @@ MESSAGES = {
         "You're running a demo: about 1% of the full version (sample data, a few steps).\n"
         "The full tool is ready and working. If you like it, want the full version, or want\n"
         "to build something like it together, message me. I believe the best things are built in teams.\n"
+        "I also offer consulting: B2B sales, outbound, prospecting, AI transformation, AI agents\n"
+        "and multi-agent systems. If your company needs it, let me know.\n"
         f"LinkedIn: {LINKEDIN}"
     ),
     "pl": (
@@ -16,6 +18,8 @@ MESSAGES = {
         "Uruchamiasz demo: ok. 1% pełnej wersji (przykładowe dane, kilka kroków).\n"
         "Pełne narzędzie jest gotowe i działa. Jeśli Ci się podoba, chcesz pełną wersję albo\n"
         "zbudować coś podobnego razem, napisz do mnie. Wierzę, że najlepsze rzeczy powstają w zespołach.\n"
+        "Oferuję też consulting: sprzedaż B2B, outbound, prospecting, transformacja AI, agenci AI\n"
+        "i systemy wieloagentowe. Jeśli Twoja firma tego potrzebuje, daj znać.\n"
         f"LinkedIn: {LINKEDIN}"
     ),
 }

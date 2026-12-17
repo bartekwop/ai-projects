@@ -19,7 +19,7 @@ Here you'll find descriptions, small working demos on sample data, and things yo
 | [AI Cards: seven AI personas for reflection](projects/ai-cards.md) | Card decks for self-reflection are popular, but most apps either predict the future or give generic advice. | Live (v3) |
 | [Psychoeducation tool (10 stages, no diagnosis)](projects/psychoeducation.md) | Good psychoeducation is hard to reach. | In development: plan and prompts done, reviewed line by line against the source method |
 | [Voice profile and text check](projects/voice-and-text-check.md) | AI-written text sounds the same everywhere. | In use for every post, caption and letter I publish |
-| [CV upgrade for AI and FDE roles](projects/fde-cv.md) | Developers want to move into AI roles, but their CVs do not show it and generic AI rewrites make it worse. | Working |
+| [CV upgrade for AI and FDE roles](projects/fde-cv.md) | Developers want to move into AI roles, but their CVs do not show it and generic AI rewrites make it worse. | Public and free (full version in this repo) |
 | [AI-assisted B2B outbound system](projects/sales-system.md) | Sales knowledge lives in people's heads and scattered docs. | In daily use, with scheduled runs every weekday morning and afternoon |
 | [Hiring signals as buying signals](projects/hiring-signals.md) | Cold outreach ignores the best public signal a company gives: who it is hiring right now. | In use since December 2026 as the top rule of the outbound system |
 | [Company discovery for B2B outreach](projects/company-discover.md) | Salespeople lose hours every week looking for companies to contact. | Working |
@@ -35,6 +35,7 @@ Every demo shows about 1% of the real tool on sample data and starts with a shor
 ```bash
 claude plugin marketplace add bartekwop/ai-projects
 claude plugin install demos@bartosz-wojtas-demos
+claude plugin install career@bartosz-wojtas-demos   # full CV skill, free
 ```
 Then in a session: `/demos:fde-cv`, `/demos:sales-method`, `/demos:company-discover`, `/demos:discovery-console`, `/demos:ai-cards`, `/demos:psychoeducation`, `/demos:text-check`, `/demos:agent-gate`, `/demos:social-stats`, `/demos:hiring-signal`, `/demos:exam-tutor`.
 
@@ -50,6 +51,20 @@ Tests: `pytest` (they run on every push, see the badge above).
 - [Where AI can help your team: 10 questions](take-away/ai-readiness.md)
 - [Agent, reviewer, gate: how to get reliable work from an AI agent](take-away/agent-reviewer-gate.md)
 - [From problem to prototype in one week](take-away/pilot-in-a-week.md)
+
+## About me
+
+I've spent many years in B2B sales for the IT market: selling for IT job boards, then building and running a job board and leading its sales. Today I work in a hybrid sales and AI role at a software house: I sell AI projects and build AI tools for the sales team. In my own time I build AI products for creators, self-reflection and psychoeducation.
+
+## Consulting
+
+I help companies with:
+- B2B sales, outbound and prospecting, including AI-assisted systems like the ones in this repo
+- AI transformation: finding where AI helps a team and bringing it in step by step
+- AI agents and multi-agent systems that deliver reliable work (reviewers, gates, human approval)
+- careers in AI: CVs and paths into AI and Forward Deployed Engineer roles
+
+If you need any of this, [message me on LinkedIn](https://www.linkedin.com/in/bartosz-wojtas/).
 
 ## Contact
 
